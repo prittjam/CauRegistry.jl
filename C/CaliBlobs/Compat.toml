@@ -103,10 +103,18 @@ VisualGeometryToolkitEstimation = "0.12.1-0.12"
 VisualGeometryToolkitFeatures = "0.9.9-0.9"
 VisualGeometryToolkitIO = "0.11"
 
-["0.7.2-0"]
+["0.7.2-0.7"]
 BlobBoards = "0.7.4-0.7"
 LocalOptimizationDoneRight = "0.7.3-0.7"
 VisualGeometryToolkitCore = "0.13.4-0.13"
 VisualGeometryToolkitEstimation = "0.12.2-0.12"
 VisualGeometryToolkitFeatures = "0.9.11-0.9"
 VisualGeometryToolkitIO = "0.11.2-0.11"
+
+["0.8-0"]
+BlobBoards = "0.8"
+LocalOptimizationDoneRight = "0.8"
+VisualGeometryToolkitCore = "0.14"
+VisualGeometryToolkitEstimation = "0.13"
+VisualGeometryToolkitFeatures = "0.10"
+VisualGeometryToolkitIO = "0.12"
